@@ -1,0 +1,55 @@
+/*
+  LiftSky24 global styles.
+  - Tailwind v4 theme + utilities are loaded (preflight is intentionally skipped so the
+    original design renders pixel-for-pixel; the base reset lives in styles/base.css).
+  - Design tokens (dark/light) live in styles/tokens.css.
+  - Each feature's hand-written CSS lives in src/styles/*.css and sits in the `components`
+    layer, so Tailwind utility classes in JSX can always override it.
+*/
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@import "../styles/tokens.css";
+@import "../styles/base.css";
+@import "../styles/layout.css";
+@import "../styles/hero.css";
+@import "../styles/home-intro.css";
+@import "../styles/home-services.css";
+@import "../styles/process.css";
+@import "../styles/home-why.css";
+@import "../styles/home-industries.css";
+@import "../styles/work.css";
+@import "../styles/blog-home.css";
+@import "../styles/contact.css";
+@import "../styles/footer.css";
+@import "../styles/reveal.css";
+@import "../styles/multipage.css";
+@import "../styles/curtain.css";
+@import "../styles/page-hero.css";
+@import "../styles/facts.css";
+@import "../styles/accordion.css";
+@import "../styles/services-page.css";
+@import "../styles/stage.css";
+@import "../styles/pricing.css";
+@import "../styles/about-page.css";
+@import "../styles/industries-page.css";
+@import "../styles/filter.css";
+@import "../styles/article.css";
+@import "../styles/contact-page.css";
+@import "../styles/cta.css";
+@import "../styles/admin.css";
+/* Expose design tokens to Tailwind utilities: bg-surface, text-ink, border-line, text-brand, font-heading ... */
+@theme inline {
+  --color-page: var(--bg);
+  --color-surface: var(--bg2);
+  --color-card: var(--card);
+  --color-ink: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-brand: var(--accent);
+  --color-brand-text: var(--accent-text);
+  --font-heading: var(--font-display);
+  --font-sans: var(--font-body);
+  --font-code: var(--font-mono);
+}

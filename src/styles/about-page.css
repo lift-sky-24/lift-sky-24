@@ -1,0 +1,24 @@
+@layer components {
+/* about: values + compare */
+.vals{display:flex;gap:12px;height:440px;margin-top:48px}
+.val{flex:1;min-width:0;border:1px solid var(--line);border-radius:26px;background:var(--bg2);padding:28px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;transition:flex .7s var(--ease),background .4s,border-color .4s}
+.val:hover,.val:focus-within,.val.on{flex:2.8;background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.val .bn{font-family:var(--font-display);font-weight:800;font-size:clamp(3rem,5vw,5rem);line-height:.8;letter-spacing:-.06em;font-style:italic;color:var(--accent-text);transition:color .4s}
+.val:hover .bn,.val.on .bn{color:var(--on-accent)}
+.val h3{font-size:1.5rem;margin-bottom:8px}
+.val p{max-height:0;opacity:0;overflow:hidden;transition:max-height .6s var(--ease),opacity .5s;color:inherit;max-width:42ch}
+.val:hover p,.val.on p{max-height:160px;opacity:1}
+@media (max-width:860px),(hover:none){.vals{flex-direction:column;height:auto}.val,.val:hover{flex:none;background:var(--bg2);color:var(--fg);border-color:var(--line);gap:24px}.val .bn,.val:hover .bn{color:var(--accent-text)}.val p,.val:hover p{max-height:none;opacity:1}}
+.cmp-w{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:24px;background:var(--bg2)}
+.cmp{width:100%;border-collapse:collapse;min-width:640px}
+.cmp th,.cmp td{padding:20px 26px;text-align:left;border-bottom:1px solid var(--line);font-size:.95rem}
+.cmp tr:last-child td{border-bottom:0}
+.cmp th{font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.cmp th.us,.cmp td.us{background:color-mix(in srgb,var(--accent) 10%,transparent);font-weight:700}
+.cmp th.us{color:var(--accent-text)}
+.cmp td:first-child{font-weight:700}
+.cmp td.no{color:var(--muted)}
+.cmp tbody tr{transition:background .3s}
+.cmp tbody tr:hover{background:var(--card)}
+
+}

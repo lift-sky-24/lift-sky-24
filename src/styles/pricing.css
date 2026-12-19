@@ -1,0 +1,38 @@
+@layer components {
+/* tabs, pricing */
+.ptabs{display:inline-flex;padding:6px;border:1px solid var(--line);border-radius:999px;background:var(--bg2);gap:4px;flex-wrap:wrap}
+.ptabs button{border:0;background:transparent;padding:12px 22px;border-radius:999px;font-weight:700;font-size:.92rem;color:var(--muted);transition:all .3s}
+.ptabs button:hover{color:var(--fg)}
+.ptabs button.on{background:var(--accent);color:var(--on-accent)}
+.pgroup{overflow-x:clip;overflow-y:visible;padding-top:14px;margin-top:-14px}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px;align-items:stretch}
+@media (max-width:1180px){.pgrid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.pgrid{grid-template-columns:1fr}}
+.plan{padding:30px}
+.plan{position:relative;padding:34px;border:1px solid var(--line);border-radius:28px;background:var(--bg2);display:flex;flex-direction:column;gap:16px;transition:transform .5s var(--ease)}
+.plan:hover{transform:translateY(-8px)}
+.plan .nm{font-family:var(--font-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text)}
+.plan .pr2{font-family:var(--font-display);font-weight:800;font-size:clamp(2.4rem,4vw,3.4rem);letter-spacing:-.04em;line-height:1}
+.plan .pr2 small{font-family:var(--font-body);font-size:.9rem;font-weight:500;color:var(--muted);letter-spacing:0;margin-left:6px}
+.plan p.t{color:var(--muted);font-size:.95rem}
+.plan ul{display:grid;gap:11px;margin:6px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
+.plan li{display:flex;gap:12px;font-size:.95rem}
+.plan li svg{flex:none;width:18px;height:18px;margin-top:3px;stroke:var(--accent-text);fill:none;stroke-width:2.4}
+.plan .btn{margin-top:auto;justify-content:center}
+.plan.feat{border-color:transparent;background:var(--card)}
+
+.plan.feat::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;background:conic-gradient(from var(--ang),var(--accent),transparent 30%,var(--accent) 62%,transparent 92%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 6s linear infinite;pointer-events:none}
+@keyframes spin{to{--ang:360deg}}
+.plan .bdg{position:absolute;top:-13px;right:26px;background:var(--accent);color:var(--on-accent);font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.pnote{margin-top:28px;color:var(--muted);font-size:.9rem;display:flex;gap:10px;align-items:flex-start;max-width:80ch}
+.incl{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--bg2);margin-top:56px}
+.incl div{padding:24px;border-right:1px solid var(--line);font-weight:700}
+.incl div:last-child{border-right:0}
+.incl small{display:block;font-weight:500;color:var(--muted);margin-top:4px;font-size:.85rem}
+@media (max-width:860px){.incl{grid-template-columns:1fr 1fr}.incl div:nth-child(2){border-right:0}.incl div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+
+}
+
+@layer components {
+.plan .pr2 small{display:block;margin:8px 0 0;white-space:nowrap}
+}

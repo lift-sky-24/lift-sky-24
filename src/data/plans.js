@@ -1,0 +1,70 @@
+// Pricing plans for every service: 4 plans each (3 fixed + Custom). The service pages AND the /pricing page both read from here,
+// so change a price in this one file and it updates everywhere. unit: "one-time" | "per month" | "custom". price 0 = custom.
+// Website prices are Dheeraj's own (4,999 / 17,999 / 33,999). Prices for the other services are suggested starting points: edit freely.
+const custom = (items, tagline) => ({ name: "Custom", price: 0, unit: "custom", tagline, featured: false, items });
+
+export const servicePlans = {
+  "web-development": [
+    { name: "Starter", price: 4999, unit: "one-time", tagline: "A simple one-page website to get online fast.", featured: false,
+      items: ["1-page responsive website", "Mobile-friendly design", "Contact form and WhatsApp button", "Basic on-page SEO", "7 days support"] },
+    { name: "Growth", price: 17999, unit: "one-time", tagline: "A multi-page website for a growing business.", featured: true,
+      items: ["Up to 6 custom-designed pages", "Services, About and Contact pages", "On-page SEO and sitemap", "Google Analytics and Search Console", "30 days support"] },
+    { name: "Business", price: 33999, unit: "one-time", tagline: "A complete site built to rank and convert.", featured: false,
+      items: ["Up to 12 pages with a blog", "Advanced SEO and schema markup", "Speed optimisation", "Lead forms with email alerts", "60 days support and a training session"] },
+    custom(["E-commerce or web application", "Custom features and integrations", "Payment gateway and orders", "Admin dashboard and user roles", "Priority support plan"], "Online stores, portals and web apps."),
+  ],
+  "software-development": [
+    { name: "Starter", price: 49999, unit: "one-time", tagline: "One focused tool that replaces a spreadsheet.", featured: false,
+      items: ["One core module or workflow", "Login and basic user roles", "Simple admin dashboard", "Data export to Excel", "30 days support"] },
+    { name: "Growth", price: 99999, unit: "one-time", tagline: "A working system for a small team.", featured: true,
+      items: ["Up to 3 modules (CRM, billing, bookings)", "Roles and permissions", "Reports and dashboards", "Email or SMS notifications", "60 days support"] },
+    { name: "Business", price: 199000, unit: "one-time", tagline: "Full business software with integrations.", featured: false,
+      items: ["Multi-module custom software", "Payment, SMS and API integrations", "Data migration from old tools", "Advanced reports and automation", "90 days support and training"] },
+    custom(["Enterprise-scale systems", "Complex workflows and approvals", "Cloud setup and scaling plan", "Dedicated team and SLA", "Ongoing roadmap support"], "Large or complex software."),
+  ],
+  "app-development": [
+    { name: "Starter", price: 59999, unit: "one-time", tagline: "A simple app to test your idea.", featured: false,
+      items: ["Android app, core features", "UI and UX design", "Basic admin panel", "Play Store publishing", "30 days support"] },
+    { name: "Growth", price: 149000, unit: "one-time", tagline: "An MVP on Android and iOS.", featured: true,
+      items: ["Android and iOS from one codebase", "Login, profiles and push notifications", "Admin dashboard", "App Store and Play Store publishing", "60 days support"] },
+    { name: "Business", price: 299000, unit: "one-time", tagline: "A full product app with payments.", featured: false,
+      items: ["Payments, maps and chat", "Advanced admin dashboard", "Analytics and crash reporting", "Performance and security testing", "90 days support"] },
+    custom(["Large or complex apps", "Custom backend and integrations", "Multi-role apps (customer, vendor, admin)", "Dedicated team", "Ongoing updates and roadmap"], "Complex apps and marketplaces."),
+  ],
+  "seo": [
+    { name: "Starter", price: 7999, unit: "per month", tagline: "SEO basics for a small website.", featured: false,
+      items: ["Site audit and keyword plan", "On-page SEO for up to 5 pages", "Google Business Profile setup", "2 blog articles a month", "Monthly report"] },
+    { name: "Growth", price: 14999, unit: "per month", tagline: "Steady monthly SEO for local and growing brands.", featured: true,
+      items: ["On-page SEO for up to 15 pages", "Local SEO and citations", "4 blog articles a month", "Backlink building", "Monthly report and call"] },
+    { name: "Business", price: 24999, unit: "per month", tagline: "Competitive SEO for bigger websites.", featured: false,
+      items: ["Technical SEO and speed fixes", "Content plan with 8 articles a month", "Quality link building", "Competitor tracking", "Weekly updates and a monthly strategy call"] },
+    custom(["Multi-location or national SEO", "E-commerce and large-site SEO", "Content team support", "Custom reporting dashboard", "Dedicated SEO manager"], "Large sites and tough keywords."),
+  ],
+  "social-media-marketing": [
+    { name: "Starter", price: 7999, unit: "per month", tagline: "Look active on one platform.", featured: false,
+      items: ["1 platform managed", "12 posts a month", "Post designs and captions", "Hashtag research", "Monthly report"] },
+    { name: "Growth", price: 14999, unit: "per month", tagline: "Two platforms with reels.", featured: true,
+      items: ["2 platforms managed", "20 posts and 4 reels a month", "Content calendar", "Comment and message replies", "Monthly report and call"] },
+    { name: "Business", price: 24999, unit: "per month", tagline: "Full social media management.", featured: false,
+      items: ["3 platforms managed", "30 posts and 8 reels a month", "Stories and highlights", "Basic ad boosting set-up", "Weekly updates"] },
+    custom(["Influencer and collaboration campaigns", "Video shoots and production", "Multi-brand management", "Community management", "Dedicated account manager"], "Bigger brands and campaigns."),
+  ],
+  "digital-marketing": [
+    { name: "Starter", price: 14999, unit: "per month", tagline: "One ad channel, managed properly.", featured: false,
+      items: ["Google Ads or Meta Ads management", "Campaign set-up and tracking", "Ad copy and creatives", "Monthly report", "Ad spend paid separately"] },
+    { name: "Growth", price: 29999, unit: "per month", tagline: "Google and Meta working together.", featured: true,
+      items: ["Google Ads and Meta Ads", "Landing page suggestions", "Conversion tracking and A/B tests", "Fortnightly optimisation", "Ad spend paid separately"] },
+    { name: "Business", price: 49999, unit: "per month", tagline: "Full-funnel paid marketing.", featured: false,
+      items: ["Search, display, video and social ads", "Email marketing campaigns", "Remarketing audiences", "Weekly reporting and optimisation", "Ad spend paid separately"] },
+    custom(["Large ad budgets", "Multi-product or multi-city campaigns", "Custom dashboards", "Dedicated account manager", "Growth roadmap"], "Bigger budgets and complex funnels."),
+  ],
+  "ai-chatbot": [
+    { name: "Starter", price: 9999, unit: "one-time", tagline: "A simple website chatbot.", featured: false,
+      items: ["Chat widget on your website", "Answers from your FAQs", "Lead capture to email", "English and Hindi replies", "15 days support"] },
+    { name: "Growth", price: 19999, unit: "one-time", tagline: "A trained chatbot that captures leads.", featured: true,
+      items: ["Trained on your website and documents", "Lead capture to Google Sheets", "Appointment or call booking", "English, Hindi and Hinglish", "30 days support"] },
+    { name: "Business", price: 39999, unit: "one-time", tagline: "Website and WhatsApp in one bot.", featured: false,
+      items: ["Website chat and WhatsApp bot", "Human handover to your team", "CRM or sheet integration", "Chat reports", "60 days support and tuning"] },
+    custom(["Order, payment or ticket workflows", "Voice or multi-language support", "Connection to your software or database", "Analytics dashboard", "Monthly improvement plan"], "Bots with deeper logic and integrations."),
+  ],
+};

@@ -1,0 +1,41 @@
+@layer components {
+/* admin panel + reviews */
+.adm{padding-block:clamp(110px,12vw,150px) 80px;min-height:70vh}
+.adm-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.adm-top nav{display:flex;gap:8px}
+.adm-top nav a{padding:10px 18px;border:1px solid var(--line);border-radius:999px;font-weight:700;background:var(--bg2)}
+.adm-top nav a.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.adm-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.adm-head h1{font-size:clamp(1.6rem,3vw,2.2rem)}
+.adm-head small{color:var(--muted);font-size:.6em}
+.adm-list{list-style:none;padding:0;display:grid;gap:12px}
+.adm-list li{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;padding:18px 20px;border:1px solid var(--line);border-radius:18px;background:var(--bg2)}
+.adm-list li b{display:block}
+.adm-list li small{display:block;color:var(--muted);margin-top:4px;word-break:break-word}
+.adm-list li p{margin-top:8px;color:var(--muted);font-size:.92rem}
+.adm-list li small a{color:var(--accent-text);text-decoration:underline}
+.adm-act{display:flex;gap:8px;flex:none}
+.adm-act .btn{padding:8px 16px;font-size:.85rem}
+.btn.danger:hover{background:#c0392b;border-color:#c0392b;color:#fff}
+.adm-empty{color:var(--muted)}
+.adm-form{max-width:860px}
+.adm-body{min-height:340px;font-family:var(--font-mono);font-size:.9rem;line-height:1.6}
+.adm-hint{color:var(--muted);font-size:.82rem;margin-top:4px}
+.adm code{font-family:var(--font-mono);background:var(--card);padding:2px 6px;border-radius:6px;font-size:.9em}
+.adm-warn{padding:16px 20px;border:1px solid var(--accent);border-radius:16px;background:color-mix(in srgb,var(--accent) 10%,transparent);margin-bottom:24px}
+.adm-warn ol{margin:10px 0 0 20px;display:grid;gap:4px}
+.adm-err{color:#e5533d;font-weight:600}
+.adm-login{max-width:420px;margin-inline:auto}
+@media (max-width:640px){.adm-list li{flex-direction:column}}
+
+/* reviews section */
+.rvw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+@media (max-width:980px){.rvw-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.rvw-grid{grid-template-columns:1fr}}
+.rvw{display:flex;flex-direction:column;gap:16px;padding:28px;border:1px solid var(--line);border-radius:24px;background:var(--bg2)}
+.rvw .stars{color:var(--accent);letter-spacing:.15em;font-size:1rem}
+.rvw blockquote{font-size:1.02rem;line-height:1.6}
+.rvw figcaption{margin-top:auto;display:grid;gap:2px}
+.rvw figcaption b{font-family:var(--font-display);font-size:1.05rem}
+.rvw figcaption span{color:var(--muted);font-size:.88rem}
+}

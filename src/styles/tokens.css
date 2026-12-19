@@ -1,0 +1,25 @@
+
+/* Concept: an ascent. Navy ground, orange lift. Page is an altitude run: a fixed gauge climbs 0 to 24,000 ft as you scroll. */
+:root{
+  --bg:#0B1020; --bg2:#10172D; --card:#151D38; --fg:#F2F4FA; --muted:#98A2BE; --line:rgba(255,255,255,.09);
+  --accent:#FF7300; --accent-text:#FF8A2B; --on-accent:#0B1020;
+  --mark:#F2F4FA; --mark2:#4C5A93; --shadow:0 24px 60px -24px rgba(0,0,0,.6);
+  --font-display:"Bricolage Grotesque Variable","Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --font-body:"Manrope Variable","Manrope","Segoe UI",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --gutter:max(16px,env(safe-area-inset-left,0px));
+  --gutter-r:max(16px,env(safe-area-inset-right,0px));
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){
+  --bg:#F4F5FA; --bg2:#FFFFFF; --card:#FFFFFF; --fg:#121829; --muted:#586280; --line:rgba(18,24,41,.11);
+  --accent:#FF7300; --accent-text:#C24F00; --on-accent:#121829;
+  --mark:#121829; --mark2:#262B4D; --shadow:0 24px 50px -28px rgba(18,24,41,.35); color-scheme:light}}
+:root[data-theme="light"]{
+  --bg:#F4F5FA; --bg2:#FFFFFF; --card:#FFFFFF; --fg:#121829; --muted:#586280; --line:rgba(18,24,41,.11);
+  --accent:#FF7300; --accent-text:#C24F00; --on-accent:#121829;
+  --mark:#121829; --mark2:#262B4D; --shadow:0 24px 50px -28px rgba(18,24,41,.35); color-scheme:light}
+:root{color-scheme:dark}
+:root[data-theme="dark"]{color-scheme:dark}
+
+@property --ang{syntax:"<angle>";initial-value:0deg;inherits:false}

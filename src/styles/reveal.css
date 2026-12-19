@@ -1,0 +1,13 @@
+@layer components {
+/* scroll reveal */
+.anim .rv{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.anim .rv.in{opacity:1;transform:none}
+.anim .rv.zoom{transform:scale(.94) translateY(24px)}
+.anim .rv.zoom.in{transform:none}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .anim .rv{opacity:1;transform:none}
+  .chart .ln{stroke-dashoffset:0}
+}
+
+}

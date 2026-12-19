@@ -1,0 +1,10 @@
+@layer components {
+/* page curtain: a lift between pages */
+.curtain{position:fixed;inset:0;background:var(--accent);z-index:200;display:grid;place-items:center;transform:translateY(100%);pointer-events:none;color:#121829}
+.curtain span{font-family:var(--font-display);font-weight:800;font-style:italic;font-size:clamp(2rem,6vw,4rem);letter-spacing:-.03em}
+.curtain.ld{animation:cdown .7s .02s var(--ease) both}
+.curtain.go{transform:translateY(0);transition:transform .55s var(--ease)}
+@keyframes cdown{from{transform:translateY(0)}to{transform:translateY(-100%)}}
+@media (prefers-reduced-motion:reduce){.curtain{display:none}}
+
+}

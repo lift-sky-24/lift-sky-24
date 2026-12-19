@@ -1,0 +1,18 @@
+@layer components {
+/* accordion */
+.acc{display:grid;gap:12px;margin-top:40px}
+.ai{border:1px solid var(--line);border-radius:20px;background:var(--bg2);transition:border-color .3s,background .3s}
+.ai:hover{border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+.ai[data-open="true"]{background:var(--card);border-color:var(--accent)}
+.aq{width:100%;background:none;border:0;text-align:left;padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:20px;font-family:var(--font-display);font-weight:700;font-size:1.15rem;letter-spacing:-.01em}
+.aq i{flex:none;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);position:relative;transition:transform .45s var(--ease),background .3s,border-color .3s}
+.aq i::before,.aq i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;background:currentColor;transform:translate(-50%,-50%)}
+.aq i::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .45s var(--ease)}
+.ai[data-open="true"] .aq i{background:var(--accent);border-color:var(--accent);color:var(--on-accent);transform:rotate(180deg)}
+.ai[data-open="true"] .aq i::after{transform:translate(-50%,-50%) rotate(0)}
+.ap{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.ai[data-open="true"] .ap{grid-template-rows:1fr}
+.ap>div{overflow:hidden}
+.ap p{padding:0 26px 24px;color:var(--muted);max-width:70ch}
+
+}

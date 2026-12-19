@@ -1,0 +1,31 @@
+@layer components {
+/* why bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:56px}
+.bt{position:relative;padding:30px;border:1px solid var(--line);border-radius:24px;background:var(--bg2);overflow:hidden;transition:transform .5s var(--ease),border-color .3s}
+.bt:hover{transform:translateY(-6px);border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
+.bt h3{font-size:1.5rem;letter-spacing:-.02em}
+.bt p{color:var(--muted);margin-top:10px;font-size:.95rem;max-width:44ch}
+.b1{grid-column:span 3}.b2{grid-column:span 3}.b3{grid-column:span 2}.b4{grid-column:span 2}.b5{grid-column:span 2}
+.b1{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.b1 p{color:color-mix(in srgb,var(--on-accent) 78%,transparent)}
+.b1:hover{border-color:var(--accent)}
+.b1 .big{font-family:var(--font-display);font-weight:800;font-size:clamp(4rem,9vw,8rem);line-height:.85;letter-spacing:-.06em;margin-bottom:18px;display:block;font-style:italic}
+.checks{display:grid;gap:10px;margin-top:20px}
+.checks li{display:flex;align-items:center;gap:12px;font-weight:600;font-size:.95rem}
+.checks li i{width:22px;height:22px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;transition:background .4s,border-color .4s,transform .5s var(--ease)}
+.checks li i svg{width:12px;height:12px;stroke:var(--on-accent);fill:none;stroke-width:3;stroke-dasharray:20;stroke-dashoffset:20;transition:stroke-dashoffset .5s .2s}
+.checks.in li i{background:var(--accent);border-color:var(--accent)}
+.checks.in li i svg{stroke-dashoffset:0}
+.checks li:nth-child(2) i,.checks li:nth-child(2) i svg{transition-delay:.15s}
+.checks li:nth-child(3) i,.checks li:nth-child(3) i svg{transition-delay:.3s}
+.checks li:nth-child(4) i,.checks li:nth-child(4) i svg{transition-delay:.45s}
+.bars{display:flex;align-items:end;gap:8px;height:110px;margin-top:22px}
+.bars i{flex:1;background:var(--card);border:1px solid var(--line);border-radius:8px 8px 0 0;height:var(--h);transform:scaleY(.08);transform-origin:bottom;transition:transform 1s var(--ease),background .3s}
+.bars.in i{transform:none}
+.bars i:last-child{background:var(--accent);border-color:var(--accent)}
+.bars i:nth-child(2){transition-delay:.1s}.bars i:nth-child(3){transition-delay:.2s}.bars i:nth-child(4){transition-delay:.3s}.bars i:nth-child(5){transition-delay:.4s}.bars i:nth-child(6){transition-delay:.5s}
+.cap{font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;margin-top:10px}
+@media (max-width:980px){.b1,.b2{grid-column:span 6}.b3,.b4{grid-column:span 3}.b5{grid-column:span 6}}
+@media (max-width:640px){.b3,.b4{grid-column:span 6}}
+
+}

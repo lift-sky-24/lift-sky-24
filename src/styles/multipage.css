@@ -1,0 +1,9 @@
+@layer components {
+/* ===== multi-page additions ===== */
+img{max-width:100%}
+[hidden]{display:none!important}
+.hdr .nav a[aria-current="page"]::after,.hdr .nav button[aria-current="page"]::after{transform:scaleX(1)}
+.mega .all{grid-column:1/-1;justify-content:space-between;align-items:center;border-top:1px solid var(--line);border-radius:0 0 12px 12px;margin-top:4px;font-weight:700;font-size:.9rem}
+.mega .all svg{width:16px;height:16px}
+
+}
